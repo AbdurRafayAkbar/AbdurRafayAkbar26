@@ -1,18 +1,64 @@
-# 💫 About Me:
-I am a passionate final-year Software Engineering student with a strong interest in backend development. Currently, I am gaining hands-on experience with Django (Python), focusing on building scalable and efficient web applications.<br><br>I have a solid foundation in HTML, CSS, and JavaScript (GSAP animations), along with backend and scripting experience in Python and Flask. I have also worked with OpenCV, exploring computer vision concepts and real-world applications.<br><br>I thrive in fast-paced environments, work effectively under pressure, and enjoy learning new technologies to continuously improve my problem-solving and development skills.<br><br>🛠️ Tech Stack<br><br>Frontend: HTML, CSS, JavaScript, GSAP<br><br>Backend: Python, Flask, Django (Learning)<br><br>Computer Vision: OpenCV<br><br>Core Skills: Backend Logic, RESTful Development, Problem Solving
+# 💫 About Me
 
+I'm a Software Engineering graduate passionate about building scalable backend systems and exploring the intersection of Software Engineering and Artificial Intelligence.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Abdur Rafay Akbar) 
+My primary focus is **Python Backend Development and AI Engineering**, with hands-on experience building web applications, intelligent systems, and AI-powered solutions.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AbdurRafayAkbar&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AbdurRafayAkbar&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdurRafayAkbar&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I work with Python, Django, Django REST Framework, and relational databases to build backend applications and RESTful APIs. Alongside backend development, I've been exploring Machine Learning, Deep Learning, NLP, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Agentic AI.
+
+I've also worked on projects involving computer vision, NLP-based classification, audio processing, and AI-driven automation.
+
+I'm particularly interested in turning practical problems into working software, experimenting with emerging technologies, and continuously improving my engineering skills.
+
+### 🛠️ Tech Stack & Areas of Interest
+
+**Languages:** Python, JavaScript, SQL
+
+**Backend Development:** Django, Django REST Framework, Flask, REST APIs
+
+**Databases:** PostgreSQL, MySQL
+
+**AI / Machine Learning:** Machine Learning, Deep Learning, NLP, OpenCV, Sentence Transformers
+
+**LLM Engineering:** Transformers, Hugging Face, LLM Fine-tuning, LoRA, RAG, Agentic AI
+
+**MLOps & Tools:** Git, GitHub, Linux, Model Deployment, AI Workflows
+
+### 🚀 Currently Exploring
+- Building production-oriented AI applications.
+- Advanced RAG architectures and Agentic AI systems.
+- LLM fine-tuning and model optimization.
+- MLOps and deploying machine learning models.
+- Scalable backend architectures and API development.
+
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/AbdurRafayAkbar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=github)](https://abdurrafayakbar.github.io/)
+
+### 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-white?style=for-the-badge&logo=opencv&logoColor=black)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=AbdurRafayAkbar&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=AbdurRafayAkbar&theme=radical&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdurRafayAkbar&theme=radical&hide_border=false&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AbdurRafayAkbar&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![](https://visitcount.itsvg.in/api?id=AbdurRafayAkbar&icon=0&color=0)
